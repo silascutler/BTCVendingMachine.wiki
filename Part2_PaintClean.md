@@ -2,4 +2,4 @@
 
 
 
-![Had bunch of rusty spots](https://raw.github.com/silascutler/BTCVendingMachine/pictures/IMAG0948.jpg?raw=true "Rust Spot")
+![Had bunch of rusty spots](https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG0948.jpg?raw=true "Rust Spot")
