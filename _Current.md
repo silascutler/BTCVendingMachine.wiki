@@ -1,9 +1,9 @@
 
 ### Front side of machine 
-<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1287.jpg?raw=true" width="500px" height="281px">
+<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1287.jpg?raw=true" width="281px" height="281.px">
 
 ### Front side of machine.  Two displays on front, one for displaying QR code for payment
-<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1288.jpg?raw=true" width="500px" height="281px">
+<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1288.jpg?raw=true" width="281px" height="500px">
 
 ### Terrible job painting / cutting top.  Smaller display will show machine status
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1291.jpg?raw=true" width="500px" height="281px">
@@ -12,7 +12,7 @@
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1289.jpg?raw=true" width="500px" height="281px">
 
 ### Backside, at the bottom, a hole will be cut for the power cord. 
-<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1299.jpg?raw=true" width="500px" height="281px">
+<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1299.jpg?raw=true" width="281px" height="500px">
 
 ### Detachable from base.  
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1298.jpg?raw=true" width="500px" height="281px">
@@ -21,7 +21,7 @@
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1297.jpg?raw=true" width="500px" height="281px">
 
 ### Oh yeah.  Also had Doublemint because they ran out of Winterfresh
-<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1294.jpg?raw=true" width="500px" height="281px">
+<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1294.jpg?raw=true" width="281px" height="500px">
 
 ### Underside of coin machine 
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1296.jpg?raw=true" width="500px" height="281px">
