@@ -5,3 +5,6 @@ The initial prototype machine used an old Cricket Lighter vending machine.  This
 [Initial Status](Part1_InitialStatus)
 
 [Painting / Cleaning](Part2_PaintClean)
+
+[Current Status](_Current)
+
