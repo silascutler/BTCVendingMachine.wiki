@@ -6,7 +6,7 @@
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1288.jpg?raw=true" width="281px" height="500px">
 
 ### Terrible job painting / cutting top.  Smaller display will show machine status
-<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1291.jpg?raw=true" width="500px" height="281px">
+<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1291.jpg?raw=true" width="281px" height="500px">
 
 ### Raspi3 will be mounted at top,
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1289.jpg?raw=true" width="500px" height="281px">
@@ -27,10 +27,10 @@
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1296.jpg?raw=true" width="500px" height="281px">
 
 ### What happens when you push the coin mechanism forward (Raspi will need to have a way to push this also)
-<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1295.jpg?raw=true" width="500px" height="281px">
+<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1295.jpg?raw=true" width="281px" height="500px">
 
 ### Below coin mechanism, there is a meta box that catches coins.  This is also when the coin mechanism isn't pushed forward. 
-<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1293.jpg?raw=true" width="500px" height="281px">
+<img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1293.jpg?raw=true" width="281px" height="500px">
 
 ### Generic shot of inside
 <img src="https://raw.github.com/silascutler/BTCVendingMachine/master/pictures/IMAG1292.jpg?raw=true" width="500px" height="281px">
