@@ -1,5 +1,5 @@
 # BTCVendingMachine wiki!
 
-[Prototype]( Prototype Machine )
+[Prototype Machine](Prototype)
 
-[Software](Software [In Progress])
+[Software [In Progress]](Software)
